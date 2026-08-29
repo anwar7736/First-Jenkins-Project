@@ -1,7 +1,7 @@
 pipeline{
     agent any
     environment{
-        MESSAGE = "Welcome to My First Jenkins Project"
+        MESSAGE = "Welcome to My First Jenkins Project with Github Webhook"
     }
     parameters{
         choice(name: 'ENV', choices:['dev', 'stage', 'prod'], description: 'Please choose any type')
